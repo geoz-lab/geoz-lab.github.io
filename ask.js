@@ -36,15 +36,15 @@
      the site; it is also the source for offline answers.
      --------------------------------------------------------- */
   var PROFILE = [
-    "Geo Zhang (also published as Ge Zhang) is a PhD candidate in Energy Resources Engineering at Stanford University, expected to graduate August 2026. Frank G. Miller Fellow. Email gmzhang@stanford.edu.",
+    "Geo Zhang (also published as Ge Zhang) is an ML/AI researcher with a PhD in Energy Resources Engineering from Stanford University (2026). Frank G. Miller Fellow. Email gmzhang@stanford.edu.",
     "Research: large language models, generative AI, reinforcement learning, computer vision, and applied machine learning, including AI for the energy transition.",
     "Methods: fine-tuning (SFT, DPO, PPO, GRPO, RLHF), RAG, agents, deep learning, physical modeling, numerical simulation, and experimental prototyping.",
     "Industry experience: ML systems at TikTok, Valuenex, Chevron, and Fervo Energy.",
-    "Publication record: 20 papers, 171 citations, h-index 9, i10-index 7, plus 60+ peer reviews. Google Scholar: https://scholar.google.com/citations?user=PZgIiEoAAAAJ",
+    "Publication record: 20 papers, 180+ citations, h-index 9, i10-index 7, plus 80+ peer reviews. Google Scholar: https://scholar.google.com/citations?user=PZgIiEoAAAAJ",
     "Selected recent work: order sensitivity as an attack surface in LLM listwise recommenders (arXiv 2026); data-efficient generation of pore-scale microstructures for rock-on-chip design (Lab on a Chip); RL fine-tuning of language models for instruction following and math reasoning (arXiv 2506.21560); large language models for carbon market insights (SPE-224146-MS); pore-scale salt precipitation under geological carbon storage conditions (Lab on a Chip 2025).",
     "Earlier work: Rayleigh-Taylor instability and lattice Boltzmann / discrete Boltzmann modeling of fracture and microchannel flow, in Physics of Fluids, Granular Matter, Geofluids, and Advances in Geo-Energy Research.",
     "Awards: URTeC Best of Paper Award (2024), NSF Nanotechnology Competition Diversity Award (2023), Frank G. Miller Fellowship (2022), Saudi Aramco Research Fellowship (2021), National Outstanding Graduation Thesis Award (2017).",
-    "Education: PhD Energy Resources Engineering, Stanford (expected Aug 2026, GPA 3.8). BE Civil Engineering, China University of Mining & Technology (2017, top 1%, National Scholarship).",
+    "Education: PhD in Energy Resources Engineering, Stanford University (2026, GPA 3.8).",
     "Currently open to ML / AI engineering and research roles in the SF Bay Area and beyond, plus research collaborations.",
     "Links: GitHub github.com/geoz-lab, LinkedIn linkedin.com/in/geozhang."
   ].join("\n");
@@ -70,19 +70,19 @@
     { keys: ["research", "work on", "focus", "interest", "llm", "language model", "reinforcement", "rl", "generative", "vision", "machine learning", "ai"],
       answer: "Geo works on large language models, generative AI, reinforcement learning, and computer vision, with a strong thread of applying them to the energy transition. Hands-on with SFT, DPO, PPO, GRPO and RLHF, plus RAG and agent systems." },
     { keys: ["publication", "paper", "cited", "citation", "h-index", "scholar", "publish"],
-      answer: "20 publications, 171 citations, an h-index of 9 and an i10-index of 7, plus 60+ peer reviews. Recent work spans LLM recommender robustness, RL fine-tuning for math reasoning, LLMs for carbon markets, and pore-scale imaging in Lab on a Chip. Full list is in the Publications section above." },
+      answer: "20 publications, 180+ citations, an h-index of 9 and an i10-index of 7, plus 80+ peer reviews. Recent work spans LLM recommender robustness, RL fine-tuning for math reasoning, LLMs for carbon markets, and pore-scale imaging in Lab on a Chip. Full list is in the Publications section above." },
     { keys: ["industry", "intern", "job experience", "company", "tiktok", "chevron", "fervo", "valuenex", "worked"],
       answer: "He has shipped ML systems at TikTok, Valuenex, Chevron, and Fervo Energy, alongside his Stanford research." },
     { keys: ["hiring", "role", "looking for", "open to", "available", "job", "opportunit", "contact", "email", "reach"],
       answer: "Geo is open to ML / AI engineering and research roles in the SF Bay Area and beyond, plus research collaborations. Email is the fastest route: gmzhang@stanford.edu." },
     { keys: ["education", "degree", "phd", "stanford", "university", "study", "graduate", "school"],
-      answer: "PhD candidate in Energy Resources Engineering at Stanford (expected August 2026, Frank G. Miller Fellow, GPA 3.8), after a BE in Civil Engineering from China University of Mining & Technology where he graduated in the top 1%." },
+      answer: "PhD in Energy Resources Engineering from Stanford University (2026), as a Frank G. Miller Fellow with a 3.8 GPA." },
     { keys: ["award", "honor", "prize", "fellowship", "recogni"],
       answer: "URTeC Best of Paper Award (2024), an NSF Nanotechnology Competition Diversity Award (2023), the Frank G. Miller Fellowship (2022), a Saudi Aramco Research Fellowship (2021), and a National Outstanding Graduation Thesis Award (2017)." },
     { keys: ["energy", "carbon", "geothermal", "hydrogen", "climate", "sustainab", "storage"],
       answer: "A large part of his work applies ML to energy and climate: carbon storage and sequestration, enhanced geothermal systems, hydrogen storage, and LLM-driven analysis of carbon markets. See the Energy section above." },
     { keys: ["who", "about", "bio", "yourself", "introduce", "hello", "hi "],
-      answer: "Geo Zhang is a Stanford PhD candidate in Energy Resources Engineering working at the intersection of LLMs, generative AI, and reinforcement learning — with industry stints at TikTok, Valuenex, Chevron, and Fervo Energy." }
+      answer: "Geo Zhang is an ML/AI researcher with a Stanford PhD in Energy Resources Engineering, working at the intersection of LLMs, generative AI, and reinforcement learning — with industry stints at TikTok, Valuenex, Chevron, and Fervo Energy." }
   ];
 
   function offlineAnswer(q) {

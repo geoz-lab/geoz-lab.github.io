@@ -124,7 +124,7 @@
   var rotator = document.getElementById("rotator");
   var words = [
     "ML Researcher", "LLM Engineer", "RL Enthusiast",
-    "Generative AI", "AI × Sustainability", "PhD Candidate @ Stanford"
+    "Generative AI", "AI × Sustainability", "PhD @ Stanford"
   ];
   if (rotator && !reduceMotion) {
     var wi = 0, ci = 0, deleting = false;

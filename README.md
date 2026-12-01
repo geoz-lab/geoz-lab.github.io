@@ -1,6 +1,6 @@
 # geoz-lab.github.io
 
-Personal site for **Geo Zhang** — PhD candidate at Stanford working on LLMs, generative AI, reinforcement learning, and applied machine learning.
+Personal site for **Geo Zhang** — ML/AI researcher with a Stanford PhD, working on LLMs, generative AI, reinforcement learning, and applied machine learning.
 
 Dependency-free static site (no frameworks, no build step), hosted on GitHub Pages.
 
